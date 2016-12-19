@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2016 Pablo Henrique de Souza Carmo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope of this license
+
+The MIT License above applies only to the original C# source code authored by
+Pablo Henrique de Souza Carmo in Assets/Scripts/ and Scripts/.
+
+It does not grant rights to third-party materials included in or referenced by
+this repository, including characters, sprites, images, fonts, music, sound
+effects, or builds containing those materials. Those materials remain subject
+to the rights of their respective owners.
+
+The presence of a third-party material in this repository does not imply that
+it is licensed under the MIT License or that permission to redistribute it has
+been granted.
+
+Third-party materials and unverified resources
+
+No accompanying license or attribution document was found for these audio
+files:
+
+- Assets/Audio/Dmitri Shostakovich - Symphony n° 2 (by André Rieu).mp3
+- Assets/Audio/G36K-SHOT.mp3
+
+The music filename alone does not verify the composition, recording,
+authorship, rights holders, or permission to redistribute it. The origin
+and license of the gunshot sound have not been verified either.
+
+Sprites, character artwork, tilesets, textures, and other images in Assets/,
+Sprites/, and Textures/ are excluded from the MIT License above. No
+accompanying license documents were found for these resources. Their origin,
+authorship, and applicable permissions have not been verified.
+
+This license grants no permission to use or redistribute third-party audio
+or visual resources. Applicable permissions must be established separately.
